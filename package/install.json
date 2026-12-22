@@ -1,0 +1,9 @@
+{
+  "name": "Telegram Alerts",
+  "code": "telegram",
+  "version": "1.0.0",
+  "author": "Fossasoft",
+  "link": "https://github.com/fossasoft/f-commerce-telegram",
+  "description": "New orders, low stock, messages and more in a Telegram chat.",
+  "update": "github:fossasoft/f-commerce-telegram"
+}
