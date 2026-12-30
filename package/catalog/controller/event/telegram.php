@@ -33,7 +33,8 @@ class Telegram extends \Fcommerce\System\Engine\Controller {
 			return;
 		}
 
-		$rows = $this->db->query("SELECT `order_status_id` FROM `" . DB_PREFIX . "order_history` WHERE `order_id` = '" . $order_id . "' ORDER BY `order_history_id` DESC LIMIT 2")->rows;
+		// An edited order is void for a moment, before it gets its status back: that is no news
+		$rows = $this->db->query("SELECT `order_status_id` FROM `" . DB_PREFIX . "order_history` WHERE `order_id` = '" . $order_id . "' AND `order_status_id` != '" . (int)$this->config->get('config_void_status_id') . "' ORDER BY `order_history_id` DESC LIMIT 2")->rows;
 
 		$active = array_merge((array)$this->config->get('config_processing_status'), (array)$this->config->get('config_complete_status'));
 
