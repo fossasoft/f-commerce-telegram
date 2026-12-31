@@ -115,6 +115,7 @@ How extensions are made: [docs.f-commerce.io/extensions](https://docs.f-commerce
 | Couriers | [ACS Courier](https://github.com/fossasoft/f-commerce-acs-courier) · [ELTA Courier](https://github.com/fossasoft/f-commerce-elta-courier) |
 | Marketplaces and feeds | [Skroutz](https://github.com/fossasoft/f-commerce-skroutz) · [BestPrice](https://github.com/fossasoft/f-commerce-bestprice) · [Product Feeds](https://github.com/fossasoft/f-commerce-product-feeds) |
 | Analytics and ads | [Google Analytics and Ads](https://github.com/fossasoft/f-commerce-google) · [Meta Pixel](https://github.com/fossasoft/f-commerce-meta) · [TikTok Pixel](https://github.com/fossasoft/f-commerce-tiktok) |
+| Search | [Smart Search](https://github.com/fossasoft/f-commerce-smart-search) |
 | Languages | [Greek language pack](https://github.com/fossasoft/f-commerce-greek) |
 
 The extensions that come with the shop are in the [catalog](https://f-commerce.io/marketplace).
